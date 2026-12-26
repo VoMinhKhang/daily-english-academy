@@ -64,3 +64,10 @@ Cấu hình chi tiết, kiến trúc và giới hạn: xem README của RTM Engl
 - Chỉ chấm điểm phát âm khi có Azure Speech. Văn bản nhận diện không được dùng thay cho điểm phát âm.
 - Tiến độ học lưu riêng trên từng thiết bị và tách biệt với app RTM.
 - Không đưa file `.env` lên GitHub. File này đã nằm trong `.gitignore`.
+
+## Cách đếm ngày học
+
+- Học ngày nào tính ngày đó. Một ngày được tính khi có ít nhất một hoạt động học: nói hoặc gõ một câu để AI phân tích, làm bài nghe/kiểm tra, hoặc ôn thẻ từ. Chỉ mở app thì không tính.
+- Lộ trình 90 ngày đi theo số ngày đã học, không theo lịch. Nghỉ bao lâu cũng học tiếp đúng ngày đang dừng.
+- Đủ 5 phần của bài luyện thì ngày đó được đánh dấu hoàn thành trên Lộ trình.
+- Lộ trình có nút "Học lại từ ngày 1". Từ đã thuộc, lỗi đã lưu và lịch ngày học vẫn giữ nguyên.
